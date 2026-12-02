@@ -6,14 +6,14 @@ using Lomont.AdventOfCode;
 // https://github.com/ChrisLomont/AdventOfCode
 
 // create files for a year of stuff
-//Utils.MakeYearFiles(2020, AdventOfCode.path);
+//Utils.MakeYearFiles(2026, AdventOfCode.path);
 //Utils.MakeYearFiles(2023, @"<paste in path to where the '2024' dir goes>"); 
-//Utils.MakeYearFiles(2018, @"C:\Users\Chris\OneDrive\Code\AdventOfCode\AdventOfCode\"); 
+//Utils.MakeYearFiles(2026, @"C:\Users\Chris\OneDrive\Code\AdventOfCode\AdventOfCode\"); 
 //return;
-//RunDays(1, 25, 2019);
+RunDays(2, 2, 2026);
 
 //Memoizer.Test();
-//return;
+return;
 
 // call RunDays() to get all,
 // RunDays(N) to get N on up, 
@@ -27,7 +27,7 @@ using Lomont.AdventOfCode;
 
 
 //RunDays(24,24,2018);
-RunDays(25, 25);
+RunDays(12,12,2025);
 
 
 void RunDays(int start = 0, int end = -1, int yearStart = -1, int yearEnd = -1)

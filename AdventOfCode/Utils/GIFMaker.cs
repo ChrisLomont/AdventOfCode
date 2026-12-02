@@ -1,4 +1,5 @@
-﻿using Lomont.GIFLib;
+﻿
+using Lomont.GIFLib;
 
 namespace Lomont.AdventOfCode.Utils
 {
